@@ -3,4 +3,7 @@
     <Project Path="Vendas.Domain/Vendas.Domain.csproj" />
   </Folder>
   <Folder Name="/tests/" />
+  <Folder Name="/tests/Commom/" />
+  <Folder Name="/tests/Entities/" />
+  <Folder Name="/tests/ValueObjects/" />
 </Solution>
